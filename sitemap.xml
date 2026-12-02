@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://nathan-bialasik-site.vercel.app/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nathan-bialasik-site.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nathan-bialasik-site.vercel.app/en"/>
+  </url>
+  <url>
+    <loc>https://nathan-bialasik-site.vercel.app/en</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nathan-bialasik-site.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nathan-bialasik-site.vercel.app/en"/>
+  </url>
+  <url>
+    <loc>https://nathan-bialasik-site.vercel.app/osteopathie-du-sport</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nathan-bialasik-site.vercel.app/osteopathie-du-sport"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nathan-bialasik-site.vercel.app/en/sports-osteopathy"/>
+  </url>
+  <url>
+    <loc>https://nathan-bialasik-site.vercel.app/en/sports-osteopathy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nathan-bialasik-site.vercel.app/osteopathie-du-sport"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nathan-bialasik-site.vercel.app/en/sports-osteopathy"/>
+  </url>
+  <url>
+    <loc>https://nathan-bialasik-site.vercel.app/preparation-physique</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nathan-bialasik-site.vercel.app/preparation-physique"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nathan-bialasik-site.vercel.app/en/performance-training"/>
+  </url>
+  <url>
+    <loc>https://nathan-bialasik-site.vercel.app/en/performance-training</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nathan-bialasik-site.vercel.app/preparation-physique"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nathan-bialasik-site.vercel.app/en/performance-training"/>
+  </url>
+  <url>
+    <loc>https://nathan-bialasik-site.vercel.app/infos-pratiques</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nathan-bialasik-site.vercel.app/infos-pratiques"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nathan-bialasik-site.vercel.app/en/practical-information"/>
+  </url>
+  <url>
+    <loc>https://nathan-bialasik-site.vercel.app/en/practical-information</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nathan-bialasik-site.vercel.app/infos-pratiques"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nathan-bialasik-site.vercel.app/en/practical-information"/>
+  </url>
+  <url>
+    <loc>https://nathan-bialasik-site.vercel.app/mentions-legales</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nathan-bialasik-site.vercel.app/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nathan-bialasik-site.vercel.app/en/legal-notice"/>
+  </url>
+  <url>
+    <loc>https://nathan-bialasik-site.vercel.app/en/legal-notice</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nathan-bialasik-site.vercel.app/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nathan-bialasik-site.vercel.app/en/legal-notice"/>
+  </url>
+  <url>
+    <loc>https://nathan-bialasik-site.vercel.app/confidentialite</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nathan-bialasik-site.vercel.app/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nathan-bialasik-site.vercel.app/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://nathan-bialasik-site.vercel.app/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nathan-bialasik-site.vercel.app/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nathan-bialasik-site.vercel.app/en/privacy"/>
+  </url>
+</urlset>
