@@ -20,16 +20,12 @@
       price3Label: 'Home visit', price3Title: 'Consultation at home', price3Body: 'Osteopathy at your home, Uccle and surroundings.',
       price4Label: 'Emergency', price4Title: 'Urgent consultation', price4Body: 'Same-day slot, outside regular hours.',
       bookLabel: 'Booking', bookTitle: 'Book online, pick your slot in a minute.',
-      bookBody: 'Appointments are managed through Helan Pro. Choose the location, the consultation type and a time that suits you.',
+      bookBody: 'Appointments are managed through Helena. Choose the location, the consultation type and a time that suits you.',
       trainingLabel: 'Performance training', trainingTitle: 'From treatment to performance.',
       trainingBody: 'Programmes built on assessment, coached in the gym in Uccle and soon in Waterloo.',
       trainingPt1: 'Return-to-sport after injury', trainingPt2: 'Strength & conditioning for competition', trainingPt3: 'Movement quality and injury prevention',
       trainingCta: 'Book a session',
       place1Label: 'Where I practise', place2Label: 'Coming soon', place2Addr: 'Waterloo — opening soon', place2Link: 'Be notified',
-      reviewsLabel: 'Patient reviews', reviewsLink: 'See all on Google',
-      rev1: '“Back locked up before a marathon, Nathan had me back on my feet in two sessions.”',
-      rev2: '“Clear explanations, precise work. Finally an osteopath who speaks training.”',
-      rev3: '“Serious follow-up after my ligament tear. Back on the pitch without fear.”',
       footerTitle: 'Ready to move better?', footerPlaces: 'Locations',
       metaTitle: 'Nathan Bialasik — Osteopath D.O. · Uccle & Waterloo',
       metaDesc: 'Nathan Bialasik, osteopath D.O. in Uccle and Waterloo. Osteopathy, sports traumatology and high-performance training. Book online.'
@@ -51,16 +47,12 @@
       price3Label: 'À domicile', price3Title: 'Consultation à domicile', price3Body: 'Ostéopathie chez vous, Uccle et environs.',
       price4Label: 'Urgence', price4Title: 'Consultation urgente', price4Body: 'Créneau le jour même, hors horaires habituels.',
       bookLabel: 'Prise de rendez-vous', bookTitle: 'Réservez en ligne, choisissez votre créneau en une minute.',
-      bookBody: "Les rendez-vous sont gérés via Helan Pro. Choisissez le lieu, le type de consultation et l'horaire qui vous convient.",
+      bookBody: "Les rendez-vous sont gérés via Helena. Choisissez le lieu, le type de consultation et l'horaire qui vous convient.",
       trainingLabel: 'Préparation physique', trainingTitle: 'Du soin à la performance.',
       trainingBody: "Programmes construits sur l'évaluation, suivis en salle à Uccle et bientôt à Waterloo.",
       trainingPt1: 'Retour au sport après blessure', trainingPt2: 'Préparation physique pour la compétition', trainingPt3: 'Qualité du mouvement et prévention',
       trainingCta: 'Réserver une séance',
       place1Label: 'Où je consulte', place2Label: 'Prochainement', place2Addr: 'Waterloo — ouverture à venir', place2Link: 'Être prévenu',
-      reviewsLabel: 'Avis patients', reviewsLink: 'Voir tous les avis Google',
-      rev1: "« Bloqué du dos avant un marathon, Nathan m'a remis sur pied en deux séances. »",
-      rev2: '« Explications claires, travail précis. Enfin un ostéo qui parle entraînement. »',
-      rev3: '« Suivi sérieux après ma rupture des ligaments. Retour au terrain sans appréhension. »',
       footerTitle: 'Prêt à bouger mieux ?', footerPlaces: 'Adresses',
       metaTitle: 'Nathan Bialasik — Ostéopathe D.O. · Uccle & Waterloo',
       metaDesc: 'Nathan Bialasik, ostéopathe D.O. à Uccle et Waterloo. Ostéopathie, traumatologie du sport et préparation physique haute performance. Prise de rendez-vous en ligne.'
@@ -69,15 +61,20 @@
 
   var nodes = document.querySelectorAll('[data-i18n]');
   var langButtons = document.querySelectorAll('.lang button');
+  var bookLinks = document.querySelectorAll('a[data-book]');
 
   function setLang(lang) {
-    if (!T[lang]) lang = 'en';
+    if (!T[lang]) lang = 'fr';
     var t = T[lang];
     for (var i = 0; i < nodes.length; i++) {
       var key = nodes[i].getAttribute('data-i18n');
       if (t[key] != null) nodes[i].textContent = t[key];
     }
     document.documentElement.lang = lang;
+    // Booking buttons: Helena serves the same profile in French (/fr/) and English (/en/).
+    for (var b = 0; b < bookLinks.length; b++) {
+      bookLinks[b].setAttribute('href', 'https://calendar.helena.care/' + lang + '/bialasik-nathan/1035932');
+    }
     document.title = t.metaTitle;
     var md = document.querySelector('meta[name="description"]');
     if (md) md.setAttribute('content', t.metaDesc);
@@ -91,14 +88,14 @@
     langButtons[k].addEventListener('click', function () { setLang(this.getAttribute('data-lang')); });
   }
 
-  // Initial language: saved choice, else browser language, else English.
+  // Initial language: saved choice, else English for English-language browsers, else French.
   var initial = null;
   try { initial = localStorage.getItem('nb-lang'); } catch (e) {}
   if (!initial) {
     var nav = (navigator.language || '').toLowerCase();
-    initial = nav.indexOf('fr') === 0 ? 'fr' : 'en';
+    initial = nav.indexOf('en') === 0 ? 'en' : 'fr';
   }
-  if (initial !== 'en') setLang(initial); else setLang('en');
+  setLang(initial);
 
   /* ---------- Mobile menu ---------- */
   var toggle = document.getElementById('menuToggle');
