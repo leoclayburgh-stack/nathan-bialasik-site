@@ -45,7 +45,6 @@ const ROUTES = {
   sport:    { fr: '/osteopathie-du-sport', en: '/en/sports-osteopathy' },
   training: { fr: '/preparation-physique', en: '/en/performance-training' },
   info:     { fr: '/infos-pratiques',      en: '/en/practical-information' },
-  legal:    { fr: '/mentions-legales',     en: '/en/legal-notice' },
   privacy:  { fr: '/confidentialite',      en: '/en/privacy' },
 };
 const fileFor = (route) => route === '/' ? 'index.html' : route === '/en' ? 'en/index.html' : route.slice(1) + '.html';
@@ -55,7 +54,7 @@ const T = JSON.parse(fs.readFileSync(path.join(__dirname, 'strings.json'), 'utf8
 Object.assign(T.fr, {
   langLabel: 'Langue', menu: 'Menu', navMain: 'Navigation principale',
   hoursTitle: 'Horaires', closed: 'Sur appel', sunday: 'Dimanche', pagesTitle: 'En savoir plus',
-  pSport: 'Ostéopathie du sport', pTraining: 'Préparation physique', pInfo: 'Infos pratiques', pLegal: 'Mentions légales', pPrivacy: 'Confidentialité',
+  pSport: 'Ostéopathie du sport', pTraining: 'Préparation physique', pInfo: 'Infos pratiques', pPrivacy: 'Confidentialité',
   moreSport: "En savoir plus sur l'ostéopathie du sport", moreTraining: 'Retour au sport et préparation physique : le détail', moreInfo: 'Horaires, adresse et infos pratiques',
   altHero: 'Athlète en sprint sur une piste', altPortrait: 'Portrait de Nathan Bialasik', altTraining: 'Coucher de soleil sur la mer',
   altKineis: 'Intérieur du Kineis Gym, Uccle', altAltitude: 'Altitude Gym', altInsta1: "Nathan sortant de l'eau lors d'un triathlon", altInsta2: 'Nathan en course sur un semi-marathon',
@@ -64,7 +63,7 @@ Object.assign(T.fr, {
 Object.assign(T.en, {
   langLabel: 'Language', menu: 'Menu', navMain: 'Main navigation',
   hoursTitle: 'Opening hours', closed: 'On call', sunday: 'Sunday', pagesTitle: 'More',
-  pSport: 'Sports osteopathy', pTraining: 'Performance training', pInfo: 'Practical information', pLegal: 'Legal notice', pPrivacy: 'Privacy',
+  pSport: 'Sports osteopathy', pTraining: 'Performance training', pInfo: 'Practical information', pPrivacy: 'Privacy',
   moreSport: 'More about sports osteopathy', moreTraining: 'Return to sport and performance training in detail', moreInfo: 'Opening hours, address and practical information',
   altHero: 'Athlete sprinting on a running track', altPortrait: 'Portrait of Nathan Bialasik', altTraining: 'Sunset over the sea',
   altKineis: 'Inside Kineis Gym, Uccle', altAltitude: 'Altitude Gym', altInsta1: 'Nathan running out of the water at a triathlon', altInsta2: 'Nathan racing a half-marathon',
@@ -167,7 +166,6 @@ ${hours}
     <a href="${u('sport')}">${esc(t.pSport)}</a>
     <a href="${u('training')}">${esc(t.pTraining)}</a>
     <a href="${u('info')}">${esc(t.pInfo)}</a>
-    <a href="${u('legal')}">${esc(t.pLegal)}</a>
     <a href="${u('privacy')}">${esc(t.pPrivacy)}</a>
   </div>
 </footer>
@@ -353,36 +351,6 @@ const PAGES = {
         ['Booking', p('Book online through ' + ext(book(l), 'Helena Pro') + ', or by phone on <a class="inline" href="tel:' + PHONE + '">' + PHONE_TXT + '</a>. Consultations are held in French or English.')],
         ['Reimbursement', p('Osteopathy is not reimbursed by Belgian compulsory health insurance. Most mutualities contribute through their complementary insurance: check with yours. INAMI number: ' + INAMI + '.')],
         ['Medical emergency', p('In a medical emergency, call 112.')],
-      ],
-    }),
-  },
-
-  /* ----- Legal notice ----- */
-  legal: {
-    fr: () => ({
-      noCta: true,
-      title: 'Mentions légales — Nathan Bialasik, ostéopathe D.O.',
-      desc: 'Mentions légales du site de Nathan Bialasik, ostéopathe D.O. à Uccle.',
-      eyebrow: 'Mentions légales', h1: 'Mentions légales', lead: 'Qui édite ce site et dans quelles conditions.',
-      sections: [
-        ['Éditeur du site', p('Nathan Bialasik, ostéopathe D.O. (indépendant)<br>Avenue Winston Churchill 84, 1180 Uccle, Belgique<br>Numéro d’entreprise (BCE) : ' + BCE + '<br>Numéro INAMI : ' + INAMI + '<br>Téléphone : <a class="inline" href="tel:' + PHONE + '">' + PHONE_TXT + '</a><br>E-mail : <a class="inline" href="mailto:' + EMAIL + '">' + EMAIL + '</a>')],
-        ['Hébergement', p('Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis — vercel.com')],
-        ['Contenu du site', p("Les informations publiées sur ce site sont générales. Elles ne constituent pas un avis médical et ne remplacent pas une consultation. En cas d'urgence, appelez le 112.")],
-        ['Propriété intellectuelle', p("Les textes et photographies de ce site ne peuvent être reproduits sans accord préalable.")],
-        ['Liens externes', p("Ce site renvoie vers des services tiers (prise de rendez-vous Helena Pro, Instagram). Leur contenu et leur politique de confidentialité relèvent de leurs éditeurs.")],
-      ],
-    }),
-    en: () => ({
-      noCta: true,
-      title: 'Legal Notice — Nathan Bialasik, Osteopath D.O.',
-      desc: 'Legal notice for the website of Nathan Bialasik, osteopath D.O. in Uccle, Brussels.',
-      eyebrow: 'Legal notice', h1: 'Legal notice', lead: 'Who publishes this site, and on what terms.',
-      sections: [
-        ['Publisher', p('Nathan Bialasik, osteopath D.O. (self-employed)<br>Avenue Winston Churchill 84, 1180 Uccle, Belgium<br>Enterprise number (BCE/KBO): ' + BCE + '<br>INAMI/RIZIV number: ' + INAMI + '<br>Phone: <a class="inline" href="tel:' + PHONE + '">' + PHONE_TXT + '</a><br>Email: <a class="inline" href="mailto:' + EMAIL + '">' + EMAIL + '</a>')],
-        ['Hosting', p('Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, United States — vercel.com')],
-        ['Content', p('The information on this site is general. It is not medical advice and does not replace a consultation. In an emergency, call 112.')],
-        ['Intellectual property', p('The text and photographs on this site may not be reproduced without prior agreement.')],
-        ['External links', p('This site links to third-party services (Helena Pro booking, Instagram). Their content and privacy policies are the responsibility of their publishers.')],
       ],
     }),
   },
