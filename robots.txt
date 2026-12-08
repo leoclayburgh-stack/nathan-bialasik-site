@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nathan-bialasik-site.vercel.app/sitemap.xml
+Sitemap: https://nathanbialasik.com/sitemap.xml

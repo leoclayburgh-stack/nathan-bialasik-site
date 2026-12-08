@@ -16,8 +16,8 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 
 /* ---------- Launch switches ---------- */
-const SITE = 'https://nathan-bialasik-site.vercel.app'; // becomes https://nathanbialasik.be once the domain is connected
-const INDEXABLE = false;                                 // true once the domain is connected
+const SITE = 'https://nathanbialasik.com';               // the real domain (bought on Vercel, 8 Dec 2026)
+const INDEXABLE = false;                                 // true on launch day, once Nathan has approved the texts
 
 /* ---------- Facts used on several pages ---------- */
 const PHONE = '+33626694685', PHONE_TXT = '+33 6 26 69 46 85';
