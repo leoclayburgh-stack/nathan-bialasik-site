@@ -17,7 +17,7 @@ const ROOT = path.join(__dirname, '..');
 
 /* ---------- Launch switches ---------- */
 const SITE = 'https://nathanbialasik.com';               // the real domain (bought on Vercel, 8 Dec 2026)
-const INDEXABLE = false;                                 // true on launch day, once Nathan has approved the texts
+const INDEXABLE = true;                                  // launched 8 Dec 2026
 
 /* ---------- Facts used on several pages ---------- */
 const PHONE = '+33626694685', PHONE_TXT = '+33 6 26 69 46 85';

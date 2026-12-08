@@ -3,15 +3,43 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "nathan-bialasik-site.vercel.app"
+        }
+      ],
+      "destination": "https://nathanbialasik.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/",
-      "has": [{ "type": "cookie", "key": "nb-lang", "value": "en" }],
+      "has": [
+        {
+          "type": "cookie",
+          "key": "nb-lang",
+          "value": "en"
+        }
+      ],
       "destination": "/en",
       "permanent": false
     },
     {
       "source": "/",
-      "has": [{ "type": "header", "key": "accept-language", "value": "^en.*" }],
-      "missing": [{ "type": "cookie", "key": "nb-lang" }],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^en.*"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "nb-lang"
+        }
+      ],
       "destination": "/en",
       "permanent": false
     }
@@ -20,8 +48,10 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Robots-Tag", "value": "noindex" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
       ]
     }
   ]
