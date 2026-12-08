@@ -25,6 +25,8 @@ const EMAIL = 'nathan.bialasik@gmail.com';
 const BCE = '1045.061.766';            // numéro d'entreprise (BCE)
 const INAMI = '0/90220/26/001';         // numéro INAMI, utile pour les mutuelles
 const INSTAGRAM = 'https://instagram.com/kisalaib';
+const REVIEW = '';                     // Google review link (g.page/r/…/review). Empty = no link shown anywhere.
+const REVIEW_TXT = { fr: 'Laisser un avis Google', en: 'Leave a Google review' };
 const book = (l) => 'https://calendar.helena.care/' + l + '/bialasik-nathan/1035932';
 const HOURS = [ // [schema.org day, fr, en, opens, closes]
   ['Monday', 'Lundi', 'Monday', '15:00', '19:30'],
@@ -148,7 +150,8 @@ function footer(l) {
     <span class="muted">Contact</span>
     <a href="tel:${PHONE}">${PHONE_TXT}</a>
     <a href="mailto:${EMAIL}">${EMAIL}</a>
-    <a href="${INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>
+    <a href="${INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>${REVIEW ? `
+    <a href="${REVIEW}" target="_blank" rel="noopener">${esc(REVIEW_TXT[l])}</a>` : ''}
   </div>
   <div class="footer-col">
     <span class="muted">${esc(t.footerPlaces)}</span>
