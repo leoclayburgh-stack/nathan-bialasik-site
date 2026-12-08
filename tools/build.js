@@ -47,6 +47,8 @@ const ROUTES = {
   info:     { fr: '/infos-pratiques',      en: '/en/practical-information' },
   privacy:  { fr: '/confidentialite',      en: '/en/privacy' },
 };
+// Pages kept out of search results (noindex, left out of the sitemap). Still linked from the footer.
+const HIDDEN = ['privacy'];
 const fileFor = (route) => route === '/' ? 'index.html' : route === '/en' ? 'en/index.html' : route.slice(1) + '.html';
 
 /* ---------- Strings ---------- */
@@ -81,7 +83,7 @@ const hoursRows = (l) => HOURS.map((h) => [l === 'fr' ? h[1] : h[2], h[3] + ' â€
 /* ---------- Shared head / header / footer ---------- */
 function head(l, key, title, desc) {
   const r = ROUTES[key];
-  const robots = INDEXABLE ? '' : '  <meta name="robots" content="noindex">\n';
+  const robots = (INDEXABLE && !HIDDEN.includes(key)) ? '' : '  <meta name="robots" content="noindex">\n';
   return `<!DOCTYPE html>
 <html lang="${l}">
 <head>
@@ -100,7 +102,10 @@ ${robots}  <link rel="canonical" href="${SITE}${r[l]}">
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(desc)}">
   <meta property="og:image" content="${SITE}/assets/img/hero-1600.jpg">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
 `;
@@ -396,7 +401,7 @@ for (const l of ['fr', 'en']) {
   write(fileFor(ROUTES.home[l]), home(l));
   for (const key of Object.keys(PAGES)) write(fileFor(ROUTES[key][l]), page(l, key, PAGES[key][l](l)));
 }
-const urls = Object.values(ROUTES).map((r) => ['fr', 'en'].map((l) =>
+const urls = Object.entries(ROUTES).filter(([key]) => !HIDDEN.includes(key)).map(([, r]) => ['fr', 'en'].map((l) =>
   `  <url>\n    <loc>${SITE}${r[l]}</loc>\n    <xhtml:link rel="alternate" hreflang="fr" href="${SITE}${r.fr}"/>\n    <xhtml:link rel="alternate" hreflang="en" href="${SITE}${r.en}"/>\n  </url>`).join('\n')).join('\n');
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls}\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);

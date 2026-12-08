@@ -40,14 +40,4 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://nathanbialasik.com/infos-pratiques"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nathanbialasik.com/en/practical-information"/>
   </url>
-  <url>
-    <loc>https://nathanbialasik.com/confidentialite</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://nathanbialasik.com/confidentialite"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nathanbialasik.com/en/privacy"/>
-  </url>
-  <url>
-    <loc>https://nathanbialasik.com/en/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://nathanbialasik.com/confidentialite"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nathanbialasik.com/en/privacy"/>
-  </url>
 </urlset>
