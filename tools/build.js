@@ -37,7 +37,7 @@ const HOURS = [ // [schema.org day, fr, en, opens, closes]
   ['Saturday', 'Samedi', 'Saturday', '10:00', '13:30'],
 ];
 const AREA = ['Uccle', 'Ixelles', 'Forest', 'Saint-Gilles', 'Watermael-Boitsfort', 'Linkebeek', 'Drogenbos', 'Rhode-Saint-Genèse'];
-const PRICES = [['price1Title', 80], ['price5Title', 80], ['price2Title', 60], ['price3Title', 100], ['price4Title', 120]];
+const PRICES = [['price1Title', 80], ['price2Title', 60], ['price3Title', 100], ['price4Title', 120]];
 
 /* ---------- Routes ---------- */
 const ROUTES = {
@@ -59,7 +59,7 @@ Object.assign(T.fr, {
   pSport: 'Ostéopathie du sport', pTraining: 'Préparation physique', pInfo: 'Infos pratiques', pPrivacy: 'Confidentialité',
   moreSport: "En savoir plus sur l'ostéopathie du sport", moreTraining: 'Retour au sport et préparation physique : le détail', moreInfo: 'Horaires, adresse et infos pratiques',
   altHero: 'Athlète en sprint sur une piste', altPortrait: 'Portrait de Nathan Bialasik', altTraining: 'Coucher de soleil sur la mer',
-  altKineis: 'Intérieur du Kineis Gym, Uccle', altAltitude: 'Altitude Gym', altInsta1: "Nathan sortant de l'eau lors d'un triathlon", altInsta2: 'Nathan en course sur un semi-marathon',
+  altKineis: 'Intérieur du Kineis Gym, Uccle', altAltitude: 'Altitude Gym',
   ctaBlockTitle: 'Prendre rendez-vous en ligne', ctaBlockBody: 'Choisissez le type de consultation et un créneau qui vous convient.',
 });
 Object.assign(T.en, {
@@ -68,7 +68,7 @@ Object.assign(T.en, {
   pSport: 'Sports osteopathy', pTraining: 'Performance training', pInfo: 'Practical information', pPrivacy: 'Privacy',
   moreSport: 'More about sports osteopathy', moreTraining: 'Return to sport and performance training in detail', moreInfo: 'Opening hours, address and practical information',
   altHero: 'Athlete sprinting on a running track', altPortrait: 'Portrait of Nathan Bialasik', altTraining: 'Sunset over the sea',
-  altKineis: 'Inside Kineis Gym, Uccle', altAltitude: 'Altitude Gym', altInsta1: 'Nathan running out of the water at a triathlon', altInsta2: 'Nathan racing a half-marathon',
+  altKineis: 'Inside Kineis Gym, Uccle', altAltitude: 'Altitude Gym',
   ctaBlockTitle: 'Book an appointment online', ctaBlockBody: 'Choose the type of consultation and a time that suits you.',
 });
 
@@ -123,7 +123,6 @@ function header(l, key) {
   <nav class="nav" id="nav" aria-label="${esc(t.navMain)}">
     <a href="${a('top')}">${esc(t.navHome)}</a>
     <a href="${a('training')}">${esc(t.navTraining)}</a>
-    <a href="${a('media')}">${esc(t.navMedia)}</a>
     <a href="${a('contact')}">${esc(t.navContact)}</a>
     <a href="${book(l)}" target="_blank" rel="noopener" class="btn btn-dark nav-cta">${esc(t.cta)}</a>
   </nav>
@@ -223,7 +222,7 @@ const HOME_META = {
        'Osteopath D.O. in Uccle: osteopathy, sports traumatology and performance training. Consultations at the practice and at home. Book online.'],
 };
 function home(l) {
-  const vars = Object.assign({}, T[l], { book: book(l), urlSport: ROUTES.sport[l], urlTraining: ROUTES.training[l], urlInfo: ROUTES.info[l] });
+  const vars = Object.assign({}, T[l], { book: book(l), urlSport: ROUTES.sport[l], urlTraining: ROUTES.training[l], urlInfo: ROUTES.info[l], phone: PHONE, phoneTxt: PHONE_TXT });
   const main = fs.readFileSync(path.join(__dirname, 'home-main.html'), 'utf8').replace(/\{\{(\w+)\}\}/g, (_, k) => {
     if (vars[k] == null) throw new Error('home: no "' + k + '" for ' + l);
     return /^(book|url)/.test(k) ? vars[k] : esc(vars[k]);

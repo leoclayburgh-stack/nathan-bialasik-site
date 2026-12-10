@@ -3,7 +3,6 @@
     "skip": "Skip to content",
     "navHome": "Home",
     "navTraining": "Performance training",
-    "navMedia": "Media",
     "navContact": "Contact",
     "cta": "Book an appointment",
     "heroA": "Osteopathy, sports traumatology and",
@@ -44,15 +43,12 @@
     "place2Link": "Be notified",
     "footerTitle": "Ready to move better?",
     "footerPlaces": "Locations",
-    "price5Label": "Consultation",
-    "price5Title": "Somato-emotional osteopathy",
-    "price5Body": "An osteopathic approach that takes into account the link between body and emotions."
+    "callNote": "For home visits, urgent appointments outside regular hours or at weekends, or any special requests, please feel free to call me directly:"
   },
   "fr": {
     "skip": "Aller au contenu",
     "navHome": "Accueil",
     "navTraining": "Préparation physique",
-    "navMedia": "Média",
     "navContact": "Contact",
     "cta": "Prendre rendez-vous",
     "heroA": "Ostéopathie, traumatologie du sport et préparation physique",
@@ -93,8 +89,6 @@
     "place2Link": "Être prévenu",
     "footerTitle": "Prêt à bouger mieux ?",
     "footerPlaces": "Adresses",
-    "price5Label": "Consultation",
-    "price5Title": "Ostéopathie somato-émotionnelle",
-    "price5Body": "Une approche ostéopathique qui tient compte du lien entre le corps et les émotions."
+    "callNote": "Pour les visites à domicile, les rendez-vous urgents en dehors des horaires ou le week-end, ou toute demande particulière, n'hésitez pas à m'appeler directement :"
   }
 }

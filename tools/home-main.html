@@ -1,10 +1,13 @@
-  <section id="top" class="hero">
-    <h1><span>{{heroA}}</span> <em>{{heroB}}</em></h1>
-    <div class="hero-row">
-      <p>{{heroSub}}</p>
-      <a href="{{book}}" target="_blank" rel="noopener" class="link-accent">{{cta}}</a>
+  <section id="top" class="hero hero-split">
+    <figure class="portrait hero-portrait">
+      <img src="/assets/img/portrait-smile-1254.jpg" srcset="/assets/img/portrait-smile-800.jpg 800w, /assets/img/portrait-smile-1254.jpg 1254w" sizes="(max-width: 860px) 100vw, 45vw" width="1254" height="1254" alt="{{altPortrait}}" fetchpriority="high">
+    </figure>
+    <div class="hero-text">
+      <h1><span>{{heroA}}</span> <em>{{heroB}}</em></h1>
+      <p class="hero-sub">{{heroSub}}</p>
+      <p class="lead">{{approachBody}}</p>
+      <a href="{{book}}" target="_blank" rel="noopener" class="btn btn-dark hero-cta">{{cta}}</a>
     </div>
-    <img class="hero-img" src="/assets/img/hero-1600.jpg" srcset="/assets/img/hero-900.jpg 900w, /assets/img/hero-1600.jpg 1600w" sizes="(max-width: 1440px) 100vw, 1344px" width="1600" height="1066" alt="{{altHero}}" fetchpriority="high">
   </section>
 
   <section id="pricing" class="pricing">
@@ -21,12 +24,6 @@
         <span class="eyebrow eyebrow-gold">{{price1Label}}</span>
         <h3>{{price1Title}}</h3>
         <p>{{price1Body}}</p>
-        <span class="price">80 €</span>
-      </article>
-      <article class="price-card">
-        <span class="eyebrow eyebrow-gold">{{price5Label}}</span>
-        <h3>{{price5Title}}</h3>
-        <p>{{price5Body}}</p>
         <span class="price">80 €</span>
       </article>
       <article class="price-card">
@@ -48,18 +45,17 @@
         <span class="price">120 €</span>
       </article>
     </div>
+    <p class="price-note">{{callNote}} <a href="tel:{{phone}}" class="link-ul link-light">{{phoneTxt}}</a></p>
     <a href="{{urlInfo}}" class="link-ul link-light">{{moreInfo}}</a>
   </section>
 
   <section id="about" class="split approach">
-    <figure class="portrait">
-      <img src="/assets/img/portrait-smile-1254.jpg" srcset="/assets/img/portrait-smile-800.jpg 800w, /assets/img/portrait-smile-1254.jpg 1254w" sizes="(max-width: 760px) 100vw, 50vw" width="1254" height="1254" alt="{{altPortrait}}" loading="lazy">
-      <figcaption>{{portraitCaption}}</figcaption>
+    <figure class="portrait approach-img">
+      <img src="/assets/img/hero-1600.jpg" srcset="/assets/img/hero-900.jpg 900w, /assets/img/hero-1600.jpg 1600w" sizes="(max-width: 860px) 100vw, 50vw" width="1600" height="1066" alt="{{altHero}}" loading="lazy">
     </figure>
     <div class="split-text">
       <span class="eyebrow">{{approachLabel}}</span>
       <h2>{{approachTitle}}</h2>
-      <p class="lead">{{approachBody}}</p>
       <div class="edu-grid">
         <div class="edu"><strong>Université libre de Bruxelles</strong><span>{{edu1}}</span></div>
         <div class="edu"><strong>Université de Lisbonne</strong><span>{{edu2}}</span></div>
@@ -91,7 +87,7 @@
       <span class="eyebrow">{{place1Label}}</span>
       <span class="place-name">Kineis Gym</span>
       <span class="place-addr">Av. Winston Churchill 84, 1180 Uccle</span>
-      <a href="https://kineis.be" target="_blank" rel="noopener" class="link-ul">kineis.be</a>
+      <a href="https://www.kineisgym.be/" target="_blank" rel="noopener" class="link-ul">kineisgym.be</a>
     </div>
     <div class="place">
       <img class="place-img" src="/assets/img/place-altitude-1400.jpg" srcset="/assets/img/place-altitude-800.jpg 800w, /assets/img/place-altitude-1400.jpg 1400w" sizes="(max-width: 640px) 100vw, 50vw" width="1424" height="949" alt="{{altAltitude}}" loading="lazy">
@@ -99,17 +95,5 @@
       <span class="place-name">Altitude Gym</span>
       <span class="place-addr">{{place2Addr}}</span>
       <a href="#contact" class="link-ul">{{place2Link}}</a>
-    </div>
-  </section>
-
-
-  <section id="media" class="media">
-    <div class="section-bar">
-      <span class="eyebrow">Instagram</span>
-      <a href="https://instagram.com/kisalaib" target="_blank" rel="noopener" class="link-ul">@kisalaib</a>
-    </div>
-    <div class="insta-grid">
-      <a href="https://instagram.com/kisalaib" target="_blank" rel="noopener" class="insta"><img src="/assets/img/insta-1-1000.jpg" srcset="/assets/img/insta-1-600.jpg 600w, /assets/img/insta-1-1000.jpg 1000w" sizes="(max-width: 860px) 50vw, 25vw" width="800" height="1000" alt="{{altInsta1}}" loading="lazy"></a>
-      <a href="https://instagram.com/kisalaib" target="_blank" rel="noopener" class="insta"><img src="/assets/img/insta-2-1000.jpg" srcset="/assets/img/insta-2-600.jpg 600w, /assets/img/insta-2-1000.jpg 1000w" sizes="(max-width: 860px) 50vw, 25vw" width="800" height="1000" alt="{{altInsta2}}" loading="lazy"></a>
     </div>
   </section>
