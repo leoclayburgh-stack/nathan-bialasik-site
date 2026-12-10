@@ -225,7 +225,8 @@ a.inline{border-bottom:1px solid var(--gold);color:var(--ink)}
 .hero-text{display:flex;flex-direction:column;gap:24px;align-items:flex-start}
 .hero-split h1{font-size:clamp(40px,5vw,72px)}
 .hero-sub{font-size:17px;line-height:1.5;color:var(--ink);font-weight:500}
-.approach-img img{aspect-ratio:4/5;object-position:center}
+.approach-img img{aspect-ratio:4/5;object-position:70% 50%}
+.hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 .price-note{font-size:15px;line-height:1.6;color:var(--dark-muted);max-width:760px}
 .price-note a{color:var(--bg)}
 @media (max-width:860px){.hero-split{grid-template-columns:1fr;gap:32px}.hero-split .portrait img{max-height:none}}

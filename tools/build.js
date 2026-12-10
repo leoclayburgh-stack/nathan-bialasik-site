@@ -24,7 +24,7 @@ const PHONE = '+33626694685', PHONE_TXT = '+33 6 26 69 46 85';
 const EMAIL = 'nathan.bialasik@gmail.com';
 const BCE = '1045.061.766';            // numéro d'entreprise (BCE)
 const INAMI = '0/90220/26/001';         // numéro INAMI, utile pour les mutuelles
-const INSTAGRAM = 'https://instagram.com/kisalaib';
+const INSTAGRAM = 'https://www.instagram.com/kisalaib';
 const REVIEW = 'https://g.page/r/CUWoZYQvlA_LEBM/review';                     // Google review link (g.page/r/…/review). Empty = no link shown anywhere.
 const REVIEW_TXT = { fr: 'Laisser un avis Google', en: 'Leave a Google review' };
 const book = (l) => 'https://calendar.helena.care/' + l + '/bialasik-nathan/1035932';
@@ -222,7 +222,7 @@ const HOME_META = {
        'Osteopath D.O. in Uccle: osteopathy, sports traumatology and performance training. Consultations at the practice and at home. Book online.'],
 };
 function home(l) {
-  const vars = Object.assign({}, T[l], { book: book(l), urlSport: ROUTES.sport[l], urlTraining: ROUTES.training[l], urlInfo: ROUTES.info[l], phone: PHONE, phoneTxt: PHONE_TXT });
+  const vars = Object.assign({}, T[l], { book: book(l), urlSport: ROUTES.sport[l], urlTraining: ROUTES.training[l], urlInfo: ROUTES.info[l], phone: PHONE, phoneTxt: PHONE_TXT, urlInsta: INSTAGRAM });
   const main = fs.readFileSync(path.join(__dirname, 'home-main.html'), 'utf8').replace(/\{\{(\w+)\}\}/g, (_, k) => {
     if (vars[k] == null) throw new Error('home: no "' + k + '" for ' + l);
     return /^(book|url)/.test(k) ? vars[k] : esc(vars[k]);

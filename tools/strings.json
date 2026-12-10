@@ -6,7 +6,7 @@
     "navContact": "Contact",
     "cta": "Book an appointment",
     "heroA": "Osteopathy, sports traumatology and",
-    "heroB": "high-performance training.",
+    "heroB": "performance training.",
     "heroSub": "Nathan Bialasik, osteopath D.O. — Uccle & Waterloo.",
     "portraitCaption": "Nathan Bialasik, osteopath D.O.",
     "approachLabel": "The approach",
@@ -43,7 +43,8 @@
     "place2Link": "Be notified",
     "footerTitle": "Ready to move better?",
     "footerPlaces": "Locations",
-    "callNote": "For home visits, urgent appointments outside regular hours or at weekends, or any special requests, please feel free to call me directly:"
+    "callNote": "For home visits, urgent appointments outside regular hours or at weekends, or any special requests, please feel free to call me directly:",
+    "instaLabel": "Follow me on Instagram"
   },
   "fr": {
     "skip": "Aller au contenu",
@@ -51,8 +52,8 @@
     "navTraining": "Préparation physique",
     "navContact": "Contact",
     "cta": "Prendre rendez-vous",
-    "heroA": "Ostéopathie, traumatologie du sport et préparation physique",
-    "heroB": "haute performance.",
+    "heroA": "Ostéopathie, traumatologie du sport et",
+    "heroB": "préparation physique.",
     "heroSub": "Nathan Bialasik, ostéopathe D.O. — Uccle & Waterloo.",
     "portraitCaption": "Nathan Bialasik, ostéopathe D.O.",
     "approachLabel": "L'approche",
@@ -89,6 +90,7 @@
     "place2Link": "Être prévenu",
     "footerTitle": "Prêt à bouger mieux ?",
     "footerPlaces": "Adresses",
-    "callNote": "Pour les visites à domicile, les rendez-vous urgents en dehors des horaires ou le week-end, ou toute demande particulière, n'hésitez pas à m'appeler directement :"
+    "callNote": "Pour les visites à domicile, les rendez-vous urgents en dehors des horaires ou le week-end, ou toute demande particulière, n'hésitez pas à m'appeler directement :",
+    "instaLabel": "Suivez-moi sur Instagram"
   }
 }
